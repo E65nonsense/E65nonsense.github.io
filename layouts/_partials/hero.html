@@ -1,0 +1,10 @@
+{{- $img := .Params.heroImage -}}
+{{- if $img -}}
+{{- $title := .Title -}}
+{{- if .IsHome }}{{ $title = site.Title }}{{ end -}}
+<div class="hero">
+    <img class="hero-img" src="{{ $img | absURL }}" alt="{{ $title | plainify }}" loading="eager">
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <h1 class="hero-title">{{ $title | markdownify }}</h1>
+</div>
+{{- end -}}

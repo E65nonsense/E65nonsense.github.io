@@ -1,6 +1,6 @@
 ﻿baseURL = 'https://E65nonsense.github.io/'
 locale = 'zh-cn'
-title = 'E65nonsense 的博客'
+title = 'E65nonsense Blog'
 theme = "PaperMod"
 defaultTheme = "auto"
 
@@ -19,6 +19,15 @@ defaultTheme = "auto"
     comments = true         # 开启评论（单篇可在 front matter 写 comments = false 关掉）
     commentSystem = "giscus"    # waline = 任何人不用登录就能评论；giscus = 访客需用 GitHub 账号登录
     DateFormat = "2006.01.02"   # 列表页左侧日期列用紧凑格式
+
+    # 首页随机名言：每次刷新从下面随机挑一条显示
+    homeQuotes = [
+        "有朋自远方来，不亦乐乎！",
+        "上网不涉密，涉密不上网",
+        "东方欲晓，莫道君行早",
+        "德才兼备，知行合一",
+        "博文约礼，成德达才"
+    ]
 
     [[params.socialIcons]]
         name = "github"
@@ -41,7 +50,7 @@ defaultTheme = "auto"
         title = "当然你也可以请我喝杯奶茶！"
 
 [params.homeInfoParams]
-    Title = "有朋自远方来，不亦乐乎！"
+    Title = "有朋自远方来，不亦乐乎"
 
 [[menu.main]]
     name = "生活"

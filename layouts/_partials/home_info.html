@@ -1,0 +1,25 @@
+{{- with site.Params.homeInfoParams }}
+<article class="first-entry home-info">
+    <header class="entry-header">
+        <h1 id="home-quote">{{ .Title | markdownify }}</h1>
+    </header>
+    <div class="entry-content md-content">
+        {{ $opts := dict "display" "block" }}
+        {{ .Content | $.Page.RenderString $opts }}
+    </div>
+    <footer class="entry-footer">
+        {{ partial "social_icons.html" (dict "align" site.Params.homeInfoParams.AlignSocialIconsTo) }}
+    </footer>
+</article>
+{{- if site.Params.homeQuotes }}
+<script>
+(function () {
+    var quotes = {{ site.Params.homeQuotes | jsonify | safeJS }};
+    var el = document.getElementById('home-quote');
+    if (el && quotes && quotes.length) {
+        el.textContent = quotes[Math.floor(Math.random() * quotes.length)];
+    }
+})();
+</script>
+{{- end }}
+{{- end -}}

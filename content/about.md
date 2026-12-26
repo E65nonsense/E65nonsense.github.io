@@ -4,7 +4,7 @@ draft = false
 title = '关于我'
 ShowToc = false
 comments = false
-cover = { image = '/images/about-cover.jpg', alt = '关于我' }
+heroImage = '/images/about-cover.jpg'
 +++
 
 你好，我是 E65nonsense

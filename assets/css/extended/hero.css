@@ -1,0 +1,61 @@
+/* 分区头图：全宽大图横幅 + 居中标题 + 悬浮导航 */
+.hero {
+    position: relative;
+    width: 100%;
+    height: clamp(260px, 38vh, 440px);
+    overflow: hidden;
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom,
+        rgba(0, 0, 0, 0.6) 0%,
+        rgba(0, 0, 0, 0.2) 40%,
+        rgba(0, 0, 0, 0.45) 100%);
+}
+
+.hero-title {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 0 24px;
+    color: #fff;
+    font-size: clamp(2rem, 5vw, 3.25rem);
+    font-weight: 700;
+    line-height: 1.2;
+    text-align: center;
+    text-shadow: 0 2px 18px rgba(0, 0, 0, 0.55);
+    z-index: 1;
+}
+
+/* 有头图时，隐藏正文里重复的标题（列表页 page-header / 单页 post-header） */
+body.has-hero .page-header,
+body.has-hero .post-header {
+    display: none;
+}
+
+/* 有头图时，导航栏悬浮在头图上，去掉图片上方的空白栏 */
+body.has-hero .header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+}
+
+body.has-hero .header a,
+body.has-hero .header .theme-toggle {
+    color: #fff;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+}
