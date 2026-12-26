@@ -7,7 +7,7 @@ comments = false
 heroImage = '/images/about-cover.jpg'
 +++
 
-你好，我是 E65nonsense
+你好，我是 E65
 
 来自北京航空航天大学计算机学院
 

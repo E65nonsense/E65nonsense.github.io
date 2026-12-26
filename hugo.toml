@@ -1,6 +1,6 @@
 ﻿baseURL = 'https://E65nonsense.github.io/'
 locale = 'zh-cn'
-title = 'E65nonsense Blog'
+title = 'E65 Blog'
 theme = "PaperMod"
 defaultTheme = "auto"
 
