@@ -53,6 +53,10 @@ defaultTheme = "auto"
     Title = "有朋自远方来，不亦乐乎"
 
 [[menu.main]]
+    name = "主页"
+    url = "/"
+    weight = 1
+[[menu.main]]
     name = "生活"
     url = "life/"
     weight = 10

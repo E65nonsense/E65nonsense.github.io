@@ -191,7 +191,6 @@ input:focus-visible {
 
     .theme-toggle:hover {
         transform: scale(1.12) rotate(12deg);
-        background-color: var(--code-bg);
     }
 
     .social-icons a:hover {
