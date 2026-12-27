@@ -43,16 +43,18 @@
 }
 
 :root {
-    /* 英文优先 Cascadia Code Light，中文及缺字回退到系统字体 */
-    --font-latin: "Cascadia Code Web", "Cascadia Code", -apple-system, "Segoe UI",
-        "PingFang SC", "Microsoft YaHei", "Source Han Sans SC", sans-serif;
-    --font-code: "Cascadia Code Web", "Cascadia Code", ui-monospace, Consolas,
-        "Courier New", monospace;
+    /* 英文优先 Cascadia Code Light，中文优先 Sarasa Mono SC（等距更纱黑体），再回退系统字体 */
+    --font-latin: "Cascadia Code Web", "Cascadia Code", "Sarasa Mono SC",
+        -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei",
+        "Source Han Sans SC", sans-serif;
+    --font-code: "Cascadia Code Web", "Cascadia Code", "Sarasa Mono SC",
+        ui-monospace, Consolas, "Courier New", monospace;
 }
 
 body {
     font-family: var(--font-latin);
     font-weight: 300;
+    font-size: 16px;
 }
 
 /* 代码块 / 行内代码同样使用 */
