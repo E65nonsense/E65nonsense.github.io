@@ -2,7 +2,7 @@
 .hero {
     position: relative;
     width: 100%;
-    height: clamp(260px, 38vh, 440px);
+    height: clamp(300px, 52vh, 620px);
     overflow: hidden;
 }
 
