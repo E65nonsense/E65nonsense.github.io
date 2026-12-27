@@ -59,3 +59,16 @@ body.has-hero .header .theme-toggle {
     color: #fff;
     text-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
 }
+
+/* 手机端：导航栏 logo 和菜单按钮保持同一行，菜单放不下时横向滚动 */
+.header-nav {
+    flex-wrap: nowrap;
+}
+
+.logo {
+    flex-shrink: 0;
+}
+
+.menu {
+    min-width: 0;
+}
